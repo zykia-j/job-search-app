@@ -1,3 +1,4 @@
+import jsxa11y from 'eslint-plugin-jsx-a11y-x'
 import js from '@eslint/js'
 import globals from 'globals'
 import reactHooks from 'eslint-plugin-react-hooks'
@@ -15,6 +16,8 @@ export default defineConfig([
       reactHooks.configs.flat.recommended,
       reactRefresh.configs.vite,
     ],
+     plugins: {'jsx-a11y-x':jsxa11y},
+      rules: {...jsxa11y.configs.recommended.rules},
     languageOptions: {
       globals: globals.browser,
     },
